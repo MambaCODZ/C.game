@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1765294978 source:c:\users\louay\onedrive\bureau\game using c\code source\game\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<windows.h>
+	<time.h>
+	<stdbool.h>
+

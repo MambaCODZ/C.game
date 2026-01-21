@@ -1,0 +1,15 @@
+
+button{
+    margin-top: 350px;
+    margin-left: 650px;
+    display: block;
+    font-size: 1.8em;
+    color: black;
+    background-color: white;
+    transition: 1.5s;
+}
+button:hover{
+    transform: scale(1.5);
+    background-color: black;
+    color: white;
+}
